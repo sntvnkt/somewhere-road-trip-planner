@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- This test runs against CommonJS-compiled TypeScript. */
 const assert = require('node:assert/strict');
 const { places } = require('../.qa-build/data.js');
 const { generateTrip } = require('../.qa-build/planner.js');
