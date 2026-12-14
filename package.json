@@ -5,23 +5,27 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "serve out",
     "lint": "eslint .",
     "test": "tsc lib/data.ts lib/planner.ts lib/trips.ts --module commonjs --target es2022 --skipLibCheck --outDir .qa-build && node tests/trips.test.cjs"
   },
   "dependencies": {
+    "lucide-react": "^0.468.0",
     "next": "^15.2.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "lucide-react": "^0.468.0"
+    "serve": "^14.2.8"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^5.0.0",
     "eslint": "^9.0.0",
     "eslint-config-next": "^15.2.0",
-    "@eslint/eslintrc": "^3.0.0"
+    "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.35"
   }
 }
