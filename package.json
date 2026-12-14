@@ -1,1 +1,27 @@
-{"name":"somewhere-road-trip-planner","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","lint":"eslint ."},"dependencies":{"next":"^15.2.0","react":"^19.0.0","react-dom":"^19.0.0","lucide-react":"^0.468.0"},"devDependencies":{"@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"^5.0.0","eslint":"^9.0.0","eslint-config-next":"^15.2.0","@eslint/eslintrc":"^3.0.0"}}
+{
+  "name": "somewhere-road-trip-planner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "tsc lib/data.ts lib/planner.ts lib/trips.ts --module commonjs --target es2022 --skipLibCheck --outDir .qa-build && node tests/trips.test.cjs"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.2.0",
+    "@eslint/eslintrc": "^3.0.0"
+  }
+}
